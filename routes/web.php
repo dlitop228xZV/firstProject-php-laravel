@@ -2,6 +2,9 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\student\StudentController;
+use App\Http\Controllers\GroupController;
+
+Route::post('/groups', [GroupController::class, 'store']);
 
 Route::get('/', function () {
     return view('welcome');
